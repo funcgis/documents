@@ -24,3 +24,9 @@ All project documentation
 - [中文支持页面](./WhySeed/zh/support.html)
 - [English Privacy](./WhySeed/en/private.html)
 - [English Support](./WhySeed/en/support.html)
+
+## TangramParadise（七巧板乐园）
+- [中文隐私政策](./TangramParadise/zh/private.html)
+- [中文支持页面](./TangramParadise/zh/support.html)
+- [English Privacy](./TangramParadise/en/private.html)
+- [English Support](./TangramParadise/en/support.html)
